@@ -2,6 +2,21 @@
 
 **[进入校园](https://backtofz.cn/)**　·　[观看 26 秒短片（1080p）](https://huyouya.github.io/3d-school/media/campus-tour.mp4)　·　[下载离线版](https://github.com/HuYouYa/3d-school/archive/refs/heads/main.zip)　·　[GitHub Pages 备用入口](https://huyouya.github.io/3d-school/realistic/)
 
+## 校园小游戏
+
+走到起点后按 **Z**，或点右上角的活动名选择玩法。按 **U** 打开校园纪念册，查看运动纪录、照片和隐藏收藏。手机可从「更多操作」进入。记得使用同一个浏览器和网址续玩。
+
+| 起点 | 快捷键 | 玩法 |
+| --- | --- | --- |
+| [篮球场](https://backtofz.cn/?player&view=7) | 8 | 五点投篮、60 秒限时连投、同学对投、自由投篮 |
+| [西花园](https://backtofz.cn/?player&view=5) | 6 | 入门跑酷，可选个人计时或同学竞速 |
+| [东广场](https://backtofz.cn/?player&view=3) | 4 | 钟楼进阶路线，可选个人计时或同学竞速 |
+| [教学楼门前](https://backtofz.cn/?player&view=6) | 7 | 摄影寻宝，按线索拍下三处景物，带走一张校园明信片 |
+
+[查看游玩说明](./游玩说明.txt)　·　[观看 55 秒小游戏实录](https://huyouya.github.io/3d-school/media/campus-games.mp4)
+
+## 校园漫游
+
 从[东广场望向阴天的教学楼](https://backtofz.cn/?view=128&cloudy)，或[跟三位同学一起回班](https://backtofz.cn/?player&view=130)。走进 [205](https://backtofz.cn/?view=51&player) 和 [206](https://backtofz.cn/?view=52&player)，看看两间教室不同的板书、卷帘和桌面。瞄准课桌的一侧，按 **E** 坐下或起身。
 
 在东广场找找三花猫，再跟着穿蓝白校服的同学走一段。教学楼五层的 40 间普通教室都能进入。从中央大楼梯上到五楼，沿连廊穿过行政楼，就能走到实验楼。
